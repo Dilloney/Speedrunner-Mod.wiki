@@ -1,4 +1,4 @@
-# _Speedrunner Mod Features_
+# Speedrunner Mod Features
 
 • Adds 19 new items, "Speedrunner Ingot", "Speedrunner Nugget", "Eye of Inferno", "Eye of Annul", "Igenous Rock", "Speedrunner Bulk", "Rotten Speedrunner Bulk", "Cooked Flesh", "Golden Steak", "Golden Porkchop", "Golden Mutton", "Golden Chicken", "Golden Cod", "Golden Salmon", "Golden Bread", "Golden Potato", "Golden Beetroot", "Raw Piglin Pork", and "Cooked Piglin Pork"! Join the discord for more information regarding these new items and changes listed below.
 
