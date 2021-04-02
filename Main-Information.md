@@ -43,3 +43,5 @@
 • Wool (of all colors) can now be used to craft string (4 pieces of string per piece of wool).
 
 • Mossy Cobblestone can now be used to craft anything that Cobblestone can craft.
+
+_You can find all of the changes in the changelog.md file in the "Code" section, and more information on other pages regarding changes and features._
