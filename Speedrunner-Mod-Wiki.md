@@ -90,8 +90,6 @@ Special shoutout to SilverTV and Jazzghost for making a video using the speedrun
 
 • Enderman now only have 7.5 hearts (previously 20) and also do less attack damage.
 
-• Ender pearls now only deal 1 heart of damage when thrown, instead of 2 and a half.
-
 • Piglin Brutes, are also annoying, and pointless. So again, I made them less annoying. Piglin Brutes now have the same amount of health as piglins do and they don't do as near as much attack damage. They will now also spawn with golden swords instead of axes. So now, these things aren't instant death.
 
 • Normal Piglins are also now more weak. They still have 8 hearts, but do less attack damage.
