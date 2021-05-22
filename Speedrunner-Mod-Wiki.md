@@ -102,7 +102,7 @@ Special shoutout to SilverTV and Jazzghost for making a video using the speedrun
 
 • Guardians will now only attack the player if they are in an 8 block range, also do less attack damage and have less health.
 
-• Tweaked saturation and hunger values for food items (both speedrunner mod items and vanilla items). Golden Carrots will now give Regeneration II for 10 seconds. Golden Steak, porkchop, and mutton can now be used to feed/heal tamed wolfs.
+• ~~Tweaked saturation and hunger values for food items (both speedrunner mod items and vanilla items). Golden Carrots will now give Regeneration II for 10 seconds. Golden Steak, porkchop, and mutton can now be used to feed/heal tamed wolfs~~ (BROKEN, GOING TO BE REMOVED IN V.1.8.1).
 
 • Iron Golems and Hoglins have 50% less health, do less attack damage and will not knock back the player as far as they normally would.
 
