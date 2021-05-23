@@ -72,7 +72,7 @@ Special shoutout to SilverTV and Jazzghost for making a video using the speedrun
 
 • Structure Loot (aka. loot tables for structures) have been completely revamped to be almost overpowered and give much more materials. Diamonds, iron, speedrunner ingots, golden apples, food, obsidian, and all the good stuff for speedrunning is now much more common. These structures include Bastions, Mineshafts, Nether Fortresses, Ruined Portals, Buried Treasure, Villages, Dungeons, Shipwrecks and Strongholds.
 
-• Wood/logs, stone variants, sandstone, basalt, blackstone, endstone, hay bales, and coal ore will now drop double of what it normally drops (ex. 1-2 stone from mining 1 stone). Netherrack will drop 1-3 of what it normally drops. Nether Gold Ore will now drop 9-36 golden nuggets when mined (unless mined with silk touch, and can be increased if mined with fortune). Dead bushes will now drop 3-9 sticks.
+• Wood/logs, stone variants, sandstone, basalt, blackstone, endstone, hay bales, and coal ore will now drop double of what it normally drops (ex. 1-2 stone from mining 1 stone). Netherrack will drop 1-3 of what it normally drops. Nether Gold Ore will now drop 9-36 golden nuggets when mined (unless mined with silk touch, and can be increased if mined with fortune). Dead bushes will now drop 3-9 sticks. Logs of all types can also be broken slightly faster. In addition, beds can be broken instantly.
 
 • Cows, pigs, sheep, chicken, rabbits, cod, salmon, tropical fish, hoglins, and piglins will now drop triple the food (1-9 pieces per time killed).
 
