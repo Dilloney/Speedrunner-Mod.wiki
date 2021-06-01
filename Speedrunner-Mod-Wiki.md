@@ -6,7 +6,7 @@ _*REQUIRED TO RUN THE MOD:*_ https://www.curseforge.com/minecraft/mc-mods/fabric
 
 Join the discord! https://discord.gg/Qu8utnCwkq
 
-Special shoutout to SilverTV and Jazzghost for making a video using the speedrunner mod!
+Special shoutout to SilverTV (now SilviaTV) and Jazzghost for making a video using the speedrunner mod!
 
 ## MOD FEATURES | ITEMS
 
