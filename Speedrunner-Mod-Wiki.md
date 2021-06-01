@@ -18,7 +18,7 @@ Special shoutout to SilverTV and Jazzghost for making a video using the speedrun
 
 ![speedrunner-tools](https://user-images.githubusercontent.com/79867677/118889086-93f2ce80-b8ca-11eb-9528-6a8addf7621e.png)
 
-• Speedrunner Armor - The armor pieces can be obtained through crafting by using speedrunner ingots. The armor is just ever so slightly better than iron, but still worse than diamond. The helmet and boots give +2 armor, chestplate giving +7 armor, and leggings giving +6 armor. The Speedrunner Boots also give the player the speed effect when worn. The durability for the armor is better than iron but worse than diamond, and it's toughness value is 0 (it used to be 1).
+• Speedrunner Armor - The armor pieces can be obtained through crafting by using speedrunner ingots. The armor is just ever so slightly better than iron, but still worse than diamond. The helmet and boots give +2 armor, chestplate giving +7 armor, and leggings giving +6 armor. The Speedrunner Boots also give the player the speed effect when worn. The Speedrunner Leggings will give the dolphins grace effect when worn while underwater. The durability for the armor is better than iron but worse than diamond, and it's toughness value is 0 (it used to be 1).
 
 ![speedrunner-armor](https://user-images.githubusercontent.com/79867677/118889740-8c7ff500-b8cb-11eb-966c-2f698f8e3a20.png)
 
@@ -64,7 +64,7 @@ Special shoutout to SilverTV and Jazzghost for making a video using the speedrun
 # MOD FEATURES | VANILLA SPEEDRUNNING CHANGES
 • Structures of all types are now more common! This includes Villages, Bastions, Nether Fortresses, Ruined Portals, Strongholds and more! Note, your world might take a few extra seconds to generate, and this feature may be a tiny bit buggy, but maybe not, during testing I didn't find anything out of the ordinary, but if you find anything out of the ordinary, please submit an issue.
 
-• The biggest change, the Ender Dragon now has 50% less health. It used to have 100 total hearts, but now it only has 50 hearts. This will make killing the dragon easier in the end, also allowing 3-beding in one-cycles to be easily possible.
+• The biggest change, the Ender Dragon now has 50% less health. It used to have 100 total hearts, but now it only has 50 hearts. It also will do less damage to entities and heal less health when in range of an end crystal. This will make killing the dragon extremely easier in the end, also allowing 3-beding in one-cycles to be easily possible.
 
 • Piglin Bartering has been completely revamped. Pearls were pretty rare in 1.16.1, and they became even MORE rare in 1.16.2. Now, they are extremely common when bartering, as well as other items such as obsidian, crying obsidian, fire charges, gravel, fire res. potions, arrows, string, and more! In addition, piglins will can now drop cooked piglin pork, iron boots enchanted with protection, soul speed, feather falling or soul speed, speedrunner ingots and nuggets, golden apples and enchanted golden apples, and speedrunner bulk's when bartering.
 
@@ -79,6 +79,8 @@ Special shoutout to SilverTV and Jazzghost for making a video using the speedrun
 • Enderman and Blazes now have a 100% drop rate for ender pearls and blaze rods. In addition, blazes will now have a chance to drop fire charges (thanks to DislikeYourVideo for the idea), gold blocks, ingots, and nuggets. These numbers can obviously be increased by using the looting enchantment.
 
 • Blazes will now only shoot a player if the player is in a 16 block radius (preivously 48 blocks) and also do less melee attack damage.
+
+• Blaze rods, Blaze Powder and Fire Charges are now fire immune.
 
 • Treasure Bastions will now spawn with a Blaze Spawner at the bottom, instead of a Magma Cube spawner.
 
@@ -102,7 +104,9 @@ Special shoutout to SilverTV and Jazzghost for making a video using the speedrun
 
 • Guardians will now only attack the player if they are in an 8 block range, also do less attack damage and have less health.
 
-• ~~Tweaked saturation and hunger values for food items (both speedrunner mod items and vanilla items). Golden Carrots will now give Regeneration II for 10 seconds. Golden Steak, porkchop, and mutton can now be used to feed/heal tamed wolfs~~ (BROKEN, GOING TO BE REMOVED IN V.1.8.1).
+• Tweaked saturation and hunger values for food items (both speedrunner mod items and vanilla items). Golden Carrots will now give Regeneration II for 10 seconds. Golden Apples will also now give Regeneration II for 10 seconds and Enchanted Golden Apples will now give Regeneration V for 30 seconds and Absorption V for 1min + 30 sec. In addition, Golden Steak, porkchop, and mutton can also be used to feed/heal tamed wolfs.
+
+• Certain blocks can now be broken faster. This includes logs, planks, stone, obsidian, and too much more to list (all changes here: https://github.com/Dilloney/Speedrunner-Mod/blob/main/misc/block-hardness-changes-1.9.md).
 
 • Iron Golems and Hoglins have 50% less health, do less attack damage and will not knock back the player as far as they normally would.
 
@@ -112,11 +116,13 @@ Special shoutout to SilverTV and Jazzghost for making a video using the speedrun
 
 • Ender pearls now only do 1 heart of damage when thrown instead of 2 and a half.
 
-• When under/in lava with the Fire Resistance effect, the player will be able to see 10 blocks further rather than 3 blocks.
+• When under/in lava with the Fire Resistance effect, the player will be able to see 25 blocks further rather than 3 blocks.
 
 • Mossy cobblestone can now be used to craft everything that you can craft with cobblestone (execpt stone/cobblestone tools).
 
 • Crying obsidian can be crafted by using 8 igneous rocks + 1 ghast tear (thanks to DislikeYourVideo for the idea).
+
+• Added new Splashes for the main menu + added a custom background for the main menu (credit to VRplaYK: https://www.minecraftforum.net/forums/mapping-and-modding-java-edition/resource-packs/3039023-vr-speedrun-logo).
 
 # MOD FEATURES | MISC
 • Blackstone, Cobblestone, Granite, Andesite, and Diorite Tools - All of these tools are the exact same as vanilla stone tools, just crafted differently and look different. In addition, obtaining granite, andesite, or diorite will grant the player with the "Stone Age" achievement and these 3 blocks can be used to craft anything that cobblestone would be able to craft.
