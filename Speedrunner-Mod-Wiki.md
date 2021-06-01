@@ -2,7 +2,7 @@
 
 A minecraft mod that makes Minecraft Speedrunning easier (for 1.16.3 - 1.16.5 fabric only). See all the features and details below
 
-REQUIRED TO RUN THE MOD: https://www.curseforge.com/minecraft/mc-mods/fabric-api/files/3304636 + https://fabricmc.net/use/
+_*REQUIRED TO RUN THE MOD:*_ https://www.curseforge.com/minecraft/mc-mods/fabric-api/files/3304636 + https://fabricmc.net/use/
 
 Join the discord! https://discord.gg/Qu8utnCwkq
 
