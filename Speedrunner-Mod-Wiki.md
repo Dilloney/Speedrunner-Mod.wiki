@@ -1,6 +1,6 @@
 # Speedrunner Mod (up-to-date WIKI)
 
-A minecraft mod that makes Minecraft Speedrunning easier (for 1.16.3 - 1.16.5 fabric only). See all the features and details below
+A minecraft mod that makes Minecraft Speedrunning easier (for 1.16.3 and 1.16.5 fabric only). See all the features and details below
 
 _*REQUIRED TO RUN THE MOD:*_ https://www.curseforge.com/minecraft/mc-mods/fabric-api/files/3304636 + https://fabricmc.net/use/
 
@@ -69,6 +69,8 @@ Special shoutout to SilverTV (now SilviaTV) and Jazzghost for making a video usi
 • Piglin Bartering has been completely revamped. Pearls were pretty rare in 1.16.1, and they became even MORE rare in 1.16.2. Now, they are extremely common when bartering, as well as other items such as obsidian, crying obsidian, fire charges, gravel, fire res. potions, arrows, string, and more! In addition, piglins will can now drop cooked piglin pork, iron boots enchanted with protection, soul speed, feather falling or soul speed, speedrunner ingots and nuggets, golden apples and enchanted golden apples, and speedrunner bulk's when bartering.
 
 • Piglins will now spawn more frequently in nether wastes and crimson forests. They also now spawn in warped forests, but not as frequently.
+
+• Eyes of Ender never break (including Eyes of Inferno and Annul).
 
 • Structure Loot (aka. loot tables for structures) have been completely revamped to be almost overpowered and give much more materials. Diamonds, iron, speedrunner ingots, golden apples, food, obsidian, and all the good stuff for speedrunning is now much more common. These structures include Bastions, Mineshafts, Nether Fortresses, Ruined Portals, Buried Treasure, Villages, Dungeons, Shipwrecks and Strongholds.
 
