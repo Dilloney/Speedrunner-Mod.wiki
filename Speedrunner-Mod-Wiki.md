@@ -1,12 +1,14 @@
 # Speedrunner Mod (up-to-date WIKI)
 
-A minecraft mod that makes Minecraft Speedrunning easier (for 1.16.3 and 1.16.5 fabric only). See all the features and details below
+A minecraft mod that makes Minecraft Speedrunning easier (for 1.16.3 - 1.17 fabric only). See all the features and details below
 
-_*REQUIRED TO RUN THE MOD:*_ https://www.curseforge.com/minecraft/mc-mods/fabric-api/files/3304636 + https://fabricmc.net/use/
+_*REQUIRED TO RUN THE MOD:*_ https://www.curseforge.com/minecraft/mc-mods/fabric-api/files + https://fabricmc.net/use/
 
 Join the discord! https://discord.gg/Qu8utnCwkq
 
 Special shoutout to SilverTV (now SilviaTV) and Jazzghost for making a video using the speedrunner mod!
+
+Check out my friend on PlanetMinecraft: https://www.planetminecraft.com/project/sneak-out-at-2-am-beta/
 
 ## MOD FEATURES | ITEMS
 
@@ -17,6 +19,10 @@ Special shoutout to SilverTV (now SilviaTV) and Jazzghost for making a video usi
 • Speedrunner Tools - These tools can be obtained through crafting by using speedrunner ingots and sticks. All of the tools attack damage is slightly better than iron, but worse than diamond. Their mining speed, is better than diamond and netherite, but worse than gold. Their durability is exactly 421, and their attack speed is the exact same as iron tools, except for the axe and shovel, both charge 0.5 quicker.
 
 ![speedrunner-tools](https://user-images.githubusercontent.com/79867677/118889086-93f2ce80-b8ca-11eb-9528-6a8addf7621e.png)
+
+• Speedrunner Bow - This bow can be obtained through crafting by using speedrunner ingots and sticks. The bow does more damage than a normal bow and has more durability.
+
+• Speedrunner Shears - This item can be obtained through crafting by using speedrunner ingots. The shears have more durability than shears and can do everything that normal shears can do EXCEPT be used in dispensers. This will hopefully be fixed in the future.
 
 • Speedrunner Armor - The armor pieces can be obtained through crafting by using speedrunner ingots. The armor is just ever so slightly better than iron, but still worse than diamond. The helmet and boots give +2 armor, chestplate giving +7 armor, and leggings giving +6 armor. The Speedrunner Boots also give the player the speed effect when worn. The Speedrunner Leggings will give the dolphins grace effect when worn while underwater. The durability for the armor is better than iron but worse than diamond, and it's toughness value is 0 (it used to be 1).
 
