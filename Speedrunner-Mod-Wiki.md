@@ -70,7 +70,7 @@ Check out my friend on PlanetMinecraft: https://www.planetminecraft.com/project/
 # MOD FEATURES | VANILLA SPEEDRUNNING CHANGES
 • Structures of all types are now more common! This includes Villages, Bastions, Nether Fortresses, Ruined Portals, Strongholds and more! Note, your world might take a few extra seconds to generate, and this feature may be a tiny bit buggy, but maybe not, during testing I didn't find anything out of the ordinary, but if you find anything out of the ordinary, please submit an issue.
 
-• The biggest change, the Ender Dragon now has 50% less health. It used to have 100 total hearts, but now it only has 50 hearts. It also will do less damage to entities and heal less health when in range of an end crystal. This will make killing the dragon extremely easier in the end, also allowing 3-beding in one-cycles to be easily possible.
+• The biggest change, the Ender Dragon now has 50% less health. It used to have 100 total hearts, but now it only has 50 hearts. It also will do less damage to entities and heal less health when in range of an end crystal. This will make killing the dragon extremely easier in the end, also allowing 3-beding in one-cycles to be easily possible. The ender dragon will now also perch more quickly when entering the end.
 
 • Piglin Bartering has been completely revamped. Pearls were pretty rare in 1.16.1, and they became even MORE rare in 1.16.2. Now, they are extremely common when bartering, as well as other items such as obsidian, crying obsidian, fire charges, gravel, fire res. potions, arrows, string, and more! In addition, piglins will can now drop cooked piglin pork, iron boots enchanted with protection, soul speed, feather falling or soul speed, speedrunner ingots and nuggets, golden apples and enchanted golden apples, and speedrunner bulk's when bartering.
 
@@ -88,7 +88,7 @@ Check out my friend on PlanetMinecraft: https://www.planetminecraft.com/project/
 
 • Blazes will now only shoot a player if the player is in a 16 block radius (preivously 48 blocks) and also do less melee attack damage.
 
-• Blaze rods, Blaze Powder and Fire Charges are now fire immune.
+• Blaze rods, Blaze Powder, Enchanted Golden Apples, and Fire Charges are now fire immune.
 
 • Treasure Bastions will now spawn with a Blaze Spawner at the bottom, instead of a Magma Cube spawner.
 
@@ -98,9 +98,9 @@ Check out my friend on PlanetMinecraft: https://www.planetminecraft.com/project/
 
 • Ghasts, are annoying. So I made them less annoying. Ghasts now have only 2.5 hearts, and will only attack the player with their fireballs if they are in a 15 block radius of the player (this range used to be 100 blocks, thank me later).
 
-• Enderman now only have 7.5 hearts (previously 20) and also do less attack damage.
+• Enderman now only have 7.5 hearts (previously 20) and also do less attack damage. They will also now only agro at the player if the player is in a 12 block range.
 
-• Piglin Brutes, are also annoying, and pointless. So again, I made them less annoying. Piglin Brutes now have the same amount of health as piglins do and they don't do as near as much attack damage. They will now also spawn with golden swords instead of axes. So now, these things aren't instant death.
+• Piglin Brutes, are also annoying, and pointless. So again, I made them less annoying. Piglin Brutes will now no longer spawn in bastions. Piglin Brutes now have the same amount of health as piglins do and they don't do as near as much attack damage. They will now also spawn with golden swords instead of axes. So now, these things aren't instant death.
 
 • Normal Piglins are also now more weak. They still have 8 hearts, but do less attack damage.
 
