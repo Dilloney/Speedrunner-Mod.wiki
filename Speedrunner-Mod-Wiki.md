@@ -69,7 +69,7 @@ Check out my friend on PlanetMinecraft: https://www.planetminecraft.com/project/
 
 • Igneous Ore + nether ore - These 2 ores can be found in their specified dimension, the igneous ore will drop 4-8 Igneous Rocks + 2-6 small XP orbs (unless mined with silk touch, thus it will drop the ore itself and no xp, if used with fortune it will drop more rocks), and the igneous nether ore will drop 2-4 igneous rocks + 2-6 small XP orbs (unless mined with silk touch, thus it will drop the ore itself and no xp, if used with fortune it will drop more rocks).
 
-![igneous-ore](https://user-images.githubusercontent.com/79867677/118892291-ad961500-b8ce-11eb-97fb-91c9666e3304.png) ![igneous-nether-ore-32px](https://user-images.githubusercontent.com/79867677/118892298-b1299c00-b8ce-11eb-9e47-a9c6ac4db8ef.png)
+![igneous_ore_block](https://user-images.githubusercontent.com/79867677/123154396-c72dfd80-d434-11eb-9a93-e55128ceebed.png) ![nether-igneous-ore](https://user-images.githubusercontent.com/79867677/123154436-d44aec80-d434-11eb-9594-3d99bf17382f.png)
 
 # MOD FEATURES | VANILLA SPEEDRUNNING CHANGES
 • Structures of all types are now more common! This includes Villages, Bastions, Nether Fortresses, Ruined Portals, Strongholds and more! Note, your world might take a few extra seconds to generate, and this feature may be a tiny bit buggy, but maybe not, during testing I didn't find anything out of the ordinary, but if you find anything out of the ordinary, please submit an issue.
