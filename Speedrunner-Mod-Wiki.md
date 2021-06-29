@@ -1,4 +1,4 @@
-# Speedrunner Mod (up-to-date WIKI)
+# Speedrunner Mod (last updated 6-29-2021)
 
 A minecraft mod that makes Minecraft Speedrunning easier (for 1.16.3 - 1.17 fabric only). See all the features and details below
 
